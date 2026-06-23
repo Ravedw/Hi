@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.ravedw.renderbypass.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "ClientWorldMixin",
+    "ClientConnectionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
